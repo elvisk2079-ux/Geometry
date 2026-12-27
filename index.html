@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><title>Начерталка к 19 января</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="План подготовки к экзамену по начертательной геометрии">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Jura:wght@700&display=swap">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#1b1a22;--mut:#66585a;--mm:#ffd3c0;--ln:#f3ab90;--pen:#1f3fc4;--on:#fff;--rule:#ecd9d1;--red:#b3261e}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#1d1513;--ink:#f7ebe5;--mut:#c3aca4;--mm:#4a2a20;--ln:#6b3d2e;--pen:#9db2ff;--on:#14182e;--rule:#40302b;--red:#ff9c8f}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#1d1513;--ink:#f7ebe5;--mut:#c3aca4;--mm:#4a2a20;--ln:#6b3d2e;--pen:#9db2ff;--on:#14182e;--rule:#40302b;--red:#ff9c8f}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:110px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Golos Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,.big{font-family:Jura,"Golos Text",sans-serif;font-weight:700;line-height:1.1;margin:0}
+h1{font-size:clamp(32px,6vw,48px)}h2{font-size:clamp(24px,4vw,32px)}
+p{margin:0}a{color:var(--pen)}
+.band{padding:28px max(5vw,16px)}.in{max-width:1080px;margin:auto}
+.mm{background:var(--mm);background-image:linear-gradient(var(--ln) 1px,transparent 1px),linear-gradient(90deg,var(--ln) 1px,transparent 1px);background-size:40px 40px}
+header .in{display:flex;flex-wrap:wrap;gap:12px 32px;align-items:end;justify-content:space-between}
+header p{max-width:34em}
+#left{font-size:20px}
+#track{position:sticky;top:0;z-index:2;background:var(--pen);color:var(--on);padding-block:12px}
+#track .in{display:grid;gap:8px}
+#cnt{display:flex;flex-wrap:wrap;gap:2px 20px;font-weight:600}
+#seg{display:flex;gap:2px;height:16px}#seg i{flex:1;border:1px solid var(--on);border-radius:1px}#seg i.on{background:var(--on)}#seg i.p1{margin-left:6px}
+.two{display:grid;gap:32px;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+#cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-top:16px}
+#cal b{font-weight:500;font-size:13px;text-align:center;color:var(--mut)}
+button{font:inherit;color:inherit;cursor:pointer;min-height:44px;border:1px solid var(--rule);background:var(--bg);border-radius:4px}
+:focus-visible{outline:3px solid var(--pen);outline-offset:2px}
+#cal button{padding:6px 2px;min-height:58px;display:flex;flex-direction:column;align-items:center;justify-content:space-between}
+#cal button.now{border:2px solid var(--pen)}#cal button.sel{background:var(--pen);color:var(--on)}
+#cal button.ok:not(.sel){background:var(--mm)}#cal button.late .n{color:var(--red);font-weight:600}#cal button.sel .n{color:inherit}
+.pips{display:flex;gap:2px}.pips i{width:7px;height:7px;border:1px solid currentColor;border-radius:50%}.pips i.on{background:currentColor}
+.note{color:var(--mut);font-size:14px;margin-top:10px}
+.dh{display:flex;justify-content:space-between;align-items:center;gap:8px}.dh div{display:flex;gap:4px}.dh button{width:44px}
+ul{list-style:none;margin:12px 0 0;padding:0}
+li.t{display:grid;grid-template-columns:44px minmax(0,1fr);border-bottom:1px solid var(--rule);padding:8px 0}
+li.t>label:first-child{display:grid;place-items:center;height:44px;cursor:pointer}
+input{appearance:none;width:26px;height:26px;margin:0;border:2px solid var(--pen);border-radius:4px;background:var(--bg);display:grid;place-items:center;cursor:pointer}
+input:checked{background:var(--pen)}input:checked::after{content:"";width:7px;height:13px;border:solid var(--on);border-width:0 3px 3px 0;transform:translateY(-2px) rotate(45deg)}
+input:disabled{opacity:.45;cursor:default}
+.k{font-weight:600}.done .tx{color:var(--mut)}
+.t a{display:inline-flex;align-items:center;min-height:44px;margin-right:16px}.t small{font-size:14px;color:var(--mut)}
+.t ol{margin:4px 0;padding-left:20px}
+#late{margin-top:28px;border-top:3px solid var(--red);padding-top:14px}#late h2{font-size:22px}
+#msg{font-size:14px}#msg:empty{display:none}
+.f{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.f button{padding:0 16px}.f [aria-pressed=true]{background:var(--pen);color:var(--on)}
+.cols{columns:2;column-gap:32px}.cols li{break-inside:avoid}@media(max-width:760px){.cols{columns:1}}
+h2+.sub{color:var(--mut);margin-top:6px}[hidden]{display:none!important}
+</style></head><body>
+<header class="band mm"><div class="in"><div><h1>Начерталка к 19&nbsp;января</h1><p>В билете два вопроса из 36 и одно практическое задание.</p></div><div id="left" class="big"></div></div></header>
+<div id="track" class="band"><div class="in"><div id="cnt" aria-live="polite"></div><div id="seg" aria-hidden="true"></div><div id="msg" role="status"></div></div></div>
+<main><section class="band"><div class="in two">
+<div><div class="dh"><h2 id="dt"></h2><div><button id="prev" aria-label="Предыдущий день">←</button><button id="next" aria-label="Следующий день">→</button></div></div><p class="sub" id="ds"></p><ul id="day"></ul><div id="late"><h2>Не сделано в прошлые дни</h2><ul id="lateL"></ul></div></div>
+<div><h2>Январь</h2><div id="cal"></div><p class="note">Кружки в клетке показывают задания дня, закрашенные сделаны. Нажмите на день, чтобы открыть его план.</p></div>
+</div></section>
+<section class="band" id="all"><div class="in"><h2>Все вопросы и практика</h2><p class="sub">Формулировки из программы. Отметка здесь и в плане дня общая. Отметки хранятся в этом браузере и на другие устройства не переносятся.</p>
+<div class="f" id="flt"><button data-f="all" aria-pressed="true">Все</button><button data-f="no" aria-pressed="false">Не сделано</button><button data-f="yes" aria-pressed="false">Сделано</button></div>
+<ul class="cols" id="qs"></ul><h2 style="margin-top:32px">Практические задания</h2><ul class="cols" id="ps"></ul><p class="note" id="none" hidden>Здесь пока пусто.</p></div></section></main>
+<script>
+{const T={"q1": {"k": "q", "n": 1, "t": "Методы проецирования. Параллельное и центральное проецирование", "d": 1, "f": "1m7CabZSYw2Hj2vVAySUCfS2mr9RYi9rP"}, "q2": {"k": "q", "n": 2, "t": "Ортогональные проекции. Закономерности и особенности построений ортогональных проекций", "d": 1, "f": "11iZwhyalaE8kVB6pfG-NLjYf3Z4p7ByY"}, "q3": {"k": "q", "n": 3, "t": "Методы определения элементов пересечения: частные и общие случаи пересечения, прямой с поверхностью, пересечение поверхностей между собой", "d": 1, "f": "1E-FCIl7wE-FoDckHciF8kTuJOcODC_o6"}, "q4": {"k": "q", "n": 4, "t": "Способы преобразования проекций: замена плоскостей проекций, вращение геометрических структур", "d": 2, "f": "1vFig9Y1vF6WXJOWkZM0TICRWQzILeqDv"}, "q5": {"k": "q", "n": 5, "t": "Система аксонометрических проекций. Структура аксонометрической системы, назначение. Виды изображения аксонометрических осей, их использование", "d": 2, "f": "198JfSOJnhL51oEHvatUDiFV-0KgfXvdY"}, "q6": {"k": "q", "n": 6, "t": "Методика перехода от ортогональных к аксонометрическим проекциям", "d": 2, "f": "1ghzVe4J9GB0BtJr-ZtRk53ZUcexrr5co"}, "q7": {"k": "q", "n": 7, "t": "Типы аксонометрии; использование аксонометрических изображений на чертеже", "d": 3, "f": "18ia1xYpjPK6CZevVjCJaaay254DBxeFb"}, "q8": {"k": "q", "n": 8, "t": "Общая методика построения теней", "d": 3, "f": "1vQmrY2JKFbOJO0HyGGQoYKLDyAYf3FmN"}, "q9": {"k": "q", "n": 9, "t": "Построение теней в ортогональных проекциях", "d": 3, "f": "17iWRXoHfP-xaRi7BTSidSYkcO3r7VtB4"}, "q10": {"k": "q", "n": 10, "t": "Построение теней в аксонометрии", "d": 4, "f": "1nt_VdQu8ya0d7ripXv21Gc7WAf9opKi0"}, "q11": {"k": "q", "n": 11, "t": "Система проекций с числовыми отметками. Структура системы, её назначение, понятие о координатных плоскостях, масштабе", "d": 4, "f": "1XIa-C3eNAQte-H5fhUNH-jzQBhtM1U6-"}, "q12": {"k": "q", "n": 12, "t": "Изображение геометрических элементов и форм, понятие об уклоне, изображение рельефа местности", "d": 4, "f": "19LYTy8vmcvaKJrLMUODxvYB14durW3Gh"}, "p1": {"k": "p", "n": 1, "t": "Сечение фигуры плоскостью на 3 проекциях и в изометрии (6 чертежей)", "d": 4, "f": "142QDz73qbzF0oVlL4Cxl6-M--ojn6W0u"}, "q13": {"k": "q", "n": 13, "t": "Методика построения откосов, насыпей и выемок, определение границ земляных работ", "d": 5, "f": "1jKpGktFdNJbvwatVyNI9rquhVqQsG5LK"}, "q14": {"k": "q", "n": 14, "t": "Перспектива. Общие сведения. Система линейной перспективы", "d": 5, "f": "1SB4atZkDx6mCNhhBmMjZ_M4z1Xj9MGA_"}, "q15": {"k": "q", "n": 15, "t": "Структура системы перспективного изображения, назначение, особенности изображения геометрических элементов в перспективе", "d": 5, "f": "1xUq70dT3iPGxQy6Ai-QpOIc7fQkxCY2n"}, "p2": {"k": "p", "n": 2, "t": "Натуральный размер сечения фигуры (3 чертежа)", "d": 5, "f": "142QDz73qbzF0oVlL4Cxl6-M--ojn6W0u"}, "q16": {"k": "q", "n": 16, "t": "Методы перехода от ортогональных к перспективным изображениям: радиальный метод, метод перспективной сетки", "d": 6, "f": "19F8PlQe5-hyniYdUnFbHsBM74acQ8u3F"}, "q17": {"k": "q", "n": 17, "t": "Перспектива интерьера. Приёмы и методы построения перспективы интерьеров", "d": 6, "f": "1oewSW3YR2BSSZoC84it2888G1x2MCY78"}, "q18": {"k": "q", "n": 18, "t": "Вспомогательные методы построений в перспективе: перспективное деление, построение отражений и т. д.", "d": 6, "f": "1w7vcot6uvAJmKo2L0-npcBMCvtOxwI9x"}, "p3": {"k": "p", "n": 3, "t": "Третья проекция группы фигур (2 чертежа)", "d": 6, "f": "142QDz73qbzF0oVlL4Cxl6-M--ojn6W0u"}, "q19": {"k": "q", "n": 19, "t": "Тени точек, линий, плоских фигур", "d": 7, "f": "1mRHBQy8mLUtC-Y8vMWe0E9a0XPDTo_Wd"}, "q20": {"k": "q", "n": 20, "t": "Тени простых геометрических тел: цилиндр и конус и т. д.", "d": 7, "f": "1IxDGOKPHkCthE7qajo8Rriq8dfQzytGi"}, "q21": {"k": "q", "n": 21, "t": "Построение перспективы непосредственно на ортогональных проекциях: способ конического сечения", "d": 7, "f": "1EOSJc139oHCrTChT8GLqpeRGzDkpuj5s"}, "p4": {"k": "p", "n": 4, "t": "Тени на деталях в ортогональных проекциях (4 чертежа)", "d": 7, "f": "142QDz73qbzF0oVlL4Cxl6-M--ojn6W0u"}, "q22": {"k": "q", "n": 22, "t": "Перспектива прямой, точки и плоскости (плоской фигуры)", "d": 8, "f": "1JXrpEGsszxyxWDXuTxKpp3yOHrFsrUbt"}, "q23": {"k": "q", "n": 23, "t": "Перспектива прямой общего положения, прямых частного положения", "d": 8, "f": "1j57WlnA4xk36mtYNWli1c3yz2OU2HJ-Q"}, "q24": {"k": "q", "n": 24, "t": "Перспектива окружности", "d": 8, "f": "1n2DxaTwdnZjip8Fv7DxRDQO23BF2r_zD"}, "p5": {"k": "p", "n": 5, "t": "Третья проекция входной группы (2 чертежа)", "d": 8, "f": "142QDz73qbzF0oVlL4Cxl6-M--ojn6W0u"}, "q25": {"k": "q", "n": 25, "t": "Выбор точки зрения и компоновка чертежа при построении перспективного изображения", "d": 9, "f": "1E6UdRK4YEwcn91fEcsimZzae2MRjQpN1"}, "q26": {"k": "q", "n": 26, "t": "Точки измерения и перспективный масштаб. Деление отрезков в перспективе и делительный масштаб", "d": 9, "f": "1R2VbbO8Xgw0nZ9i3L0HUl2jfa_o143Y4"}, "q27": {"k": "q", "n": 27, "t": "Способ архитекторов", "d": 9, "f": "1HCeX3rnpeNHsLu2_t1bBk4Od1AjiNTSw"}, "p6": {"k": "p", "n": 6, "t": "Изометрия и тени в изометрии (2 чертежа)", "d": 9, "f": "142QDz73qbzF0oVlL4Cxl6-M--ojn6W0u"}, "q28": {"k": "q", "n": 28, "t": "Построение перспективы при недоступных точках схода", "d": 10, "f": "1HhQM9M-0kUuroe_GnR3uGxa4uusDRljR"}, "q29": {"k": "q", "n": 29, "t": "Принцип построения перспективы фрагментов и деталей: перспектива цилиндра и конуса, перспектива круглых форм. Перспектива карниза", "d": 10, "f": "1JNmsjcYp9hsA7NfvAwbky2CwGF41IBju"}, "q30": {"k": "q", "n": 30, "t": "Принцип построения перспективы деталей: перспектива обобщённой базы, перспектива обобщённой капители", "d": 10, "f": "1dMa0I4KidymeBLKR8cmLqODfymznvflv"}, "p7": {"k": "p", "n": 7, "t": "Перспектива любым известным способом (2 чертежа)", "d": 10, "f": "142QDz73qbzF0oVlL4Cxl6-M--ojn6W0u"}, "q31": {"k": "q", "n": 31, "t": "Перспектива деталей с концентрическими окружностями", "d": 11, "f": "1SCeSkk9M8JRrHME1_kT310GqmbO807iQ"}, "q32": {"k": "q", "n": 32, "t": "Перспектива планировки", "d": 11, "f": "10r0gSJDweT44HsRmSg32Y0ZqzUqsfv9v"}, "q33": {"k": "q", "n": 33, "t": "Тени на перспективных изображениях. Особенности построения", "d": 11, "f": "1o4onkMi-6sMCH73YlI9ZdLoFisN4NVOw"}, "p8": {"k": "p", "n": 8, "t": "Перспектива способом архитекторов (2 чертежа)", "d": 11, "f": "142QDz73qbzF0oVlL4Cxl6-M--ojn6W0u"}, "q34": {"k": "q", "n": 34, "t": "Способы построения теней: способ лучевых сечений", "d": 12, "f": "1vDRU54SxbqTwZ0H1fOty8VFOnsJN5ONy"}, "q35": {"k": "q", "n": 35, "t": "Способы построения теней: способ касательных конусов и цилиндров", "d": 12, "f": "1fWSQrHDPCOFin2csfrZUZnYg65kgKsqS"}, "q36": {"k": "q", "n": 36, "t": "Способ «выноса». Способ обратных лучей", "d": 12, "f": "1uLpnQTTTXzHBMi_0bbbzFIDsCKUfeu4b"}, "p9": {"k": "p", "n": 9, "t": "Диметрия по трём проекциям (2 чертежа)", "d": 12, "f": "142QDz73qbzF0oVlL4Cxl6-M--ojn6W0u"}, "r13a": {"k": "r", "n": 0, "t": "Повторить проекции, аксонометрию и числовые отметки: вопросы 1–7 и 11–13", "d": 13, "f": "1gKdtoMD_vVz_BvgTciAi78kjzNAHoLxb"}, "r13b": {"k": "r", "n": 0, "t": "Начертить заново трудное из практики 1, 2, 3, 5 и 9", "d": 13, "f": "142QDz73qbzF0oVlL4Cxl6-M--ojn6W0u"}, "r14a": {"k": "r", "n": 0, "t": "Повторить перспективу: вопросы 14–18 и 21–32", "d": 14, "f": "1gKdtoMD_vVz_BvgTciAi78kjzNAHoLxb"}, "r14b": {"k": "r", "n": 0, "t": "Начертить заново трудное из практики 7 и 8", "d": 14, "f": "142QDz73qbzF0oVlL4Cxl6-M--ojn6W0u"}, "r15a": {"k": "r", "n": 0, "t": "Повторить тени: вопросы 8–10, 19, 20 и 33–36", "d": 15, "f": "1gKdtoMD_vVz_BvgTciAi78kjzNAHoLxb"}, "r15b": {"k": "r", "n": 0, "t": "Начертить заново трудное из практики 4 и 6", "d": 15, "f": "142QDz73qbzF0oVlL4Cxl6-M--ojn6W0u"}, "t1": {"k": "t", "n": 1, "t": "Ответить без подсказок, засечь время", "d": 16, "x": ["Вопрос 4. Способы преобразования проекций", "Вопрос 8. Общая методика построения теней", "Практика 4. Тени на деталях в ортогональных проекциях, лестница"]}, "t2": {"k": "t", "n": 2, "t": "Ответить без подсказок, засечь время", "d": 16, "x": ["Вопрос 2. Ортогональные проекции", "Вопрос 27. Способ архитекторов", "Практика 1. Сечение фигуры плоскостью на 3 проекциях и в изометрии"]}, "t3": {"k": "t", "n": 3, "t": "Ответить без подсказок, засечь время", "d": 17, "x": ["Вопрос 9. Тени в ортогональных проекциях", "Вопрос 16. Радиальный метод и перспективная сетка", "Практика 8. Перспектива способом архитекторов"]}, "t4": {"k": "t", "n": 4, "t": "Ответить без подсказок, засечь время", "d": 17, "x": ["Вопрос 12. Уклон, рельеф местности", "Вопрос 24. Перспектива окружности", "Практика 3. Третья проекция группы фигур"]}, "t5": {"k": "t", "n": 5, "t": "Ответить без подсказок, засечь время", "d": 18, "x": ["Вопрос 5. Система аксонометрических проекций", "Вопрос 33. Тени на перспективных изображениях", "Практика 6. Изометрия и тени в изометрии"]}, "t6": {"k": "t", "n": 6, "t": "Ответить без подсказок, засечь время", "d": 18, "x": ["Вопрос 3. Пересечение прямых, плоскостей, поверхностей", "Вопрос 36. Способ выноса, способ обратных лучей", "Практика 7. Перспектива любым известным способом"]}, "e16": {"k": "r", "n": 0, "t": "Разобрать ошибки", "d": 16}, "e17": {"k": "r", "n": 0, "t": "Разобрать ошибки", "d": 17}, "e18": {"k": "r", "n": 0, "t": "Разобрать ошибки", "d": 18}, "bag": {"k": "r", "n": 0, "t": "Собрать альбом графических работ и чертёжные инструменты", "d": 18}},D={"1": ["q1", "q2", "q3"], "2": ["q4", "q5", "q6"], "3": ["q7", "q8", "q9"], "4": ["q10", "q11", "q12", "p1"], "5": ["q13", "q14", "q15", "p2"], "6": ["q16", "q17", "q18", "p3"], "7": ["q19", "q20", "q21", "p4"], "8": ["q22", "q23", "q24", "p5"], "9": ["q25", "q26", "q27", "p6"], "10": ["q28", "q29", "q30", "p7"], "11": ["q31", "q32", "q33", "p8"], "12": ["q34", "q35", "q36", "p9"], "13": ["r13a", "r13b"], "14": ["r14a", "r14b"], "15": ["r15a", "r15b"], "16": ["t1", "t2", "e16"], "17": ["t3", "t4", "e17"], "18": ["t5", "t6", "e18", "bag"]},ROOT="1gKdtoMD_vVz_BvgTciAi78kjzNAHoLxb";
+const $=i=>document.getElementById(i),U='https://drive.google.com/drive/folders/',W=['воскресенье','понедельник','вторник','среда','четверг','пятница','суббота'];
+const ks=Object.keys(T),qs=ks.filter(i=>T[i].k=='q').sort((a,b)=>T[a].n-T[b].n),ps=ks.filter(i=>T[i].k=='p');
+let store={},ready=false,filter='all';
+const pl=(n,a,b,c)=>n%10==1&&n%100!=11?a:n%10>1&&n%10<5&&(n%100<12||n%100>14)?b:c;
+// номер дня января 2027: 0 и меньше до старта, больше 19 после экзамена
+const now=()=>{const d=new Date();return Math.round((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())-Date.UTC(2026,11,31))/864e5)};
+const clamp=n=>Math.min(19,Math.max(1,n));
+let cur=now(),sel=clamp(cur);
+const isDone=i=>!!store[i];
+const name=t=>t.k=='q'?'Вопрос '+t.n+'. ':t.k=='p'?'Практика '+t.n+'. ':t.k=='t'?'Билет '+t.n+'. ':'';
+const li=(i,w,day)=>{const t=T[i],id=w+'-'+i;return `<li class="t" data-i="${i}"><label for="${id}"><input type="checkbox" id="${id}" disabled></label><div><label for="${id}" class="tx"><span class="k">${name(t)}</span>${t.t}</label>${t.x?`<ol>${t.x.map(x=>`<li>${x}</li>`).join('')}</ol>`:''}<div>${t.f?`<a href="${U+t.f}" target="_blank" rel="noopener">${t.k=='q'?'Открыть ответ':'Открыть папку'}</a>`:''}${day?`<small>${t.d} января</small>`:''}</div></div></li>`};
+const SUB=n=>n<=12?'Прочитать ответ, закрыть, пересказать своими словами и начертить главный рисунок от руки.'+(n>3?' В практике решить самому хотя бы один чертёж.':''):n<=15?'Сначала вспомнить без подсказки, потом сверить с ответом.':n<=18?(n==16?'Билет 1 дан в программе как образец, билет 2 тренировочный.':'Билеты тренировочные: настоящие сочетания вопросов неизвестны.'):'Экзамен. По программе к нему допускают, когда сданы все работы семестра. Возьмите альбом графических работ с обложкой и титульным листом.';
+function mark(){ // только состояние, поля не пересоздаются
+ for(const l of document.querySelectorAll('li.t')){const d=isDone(l.dataset.i),c=l.querySelector('input');c.checked=d;c.disabled=!ready;l.classList.toggle('done',d)}
+ for(const id of['qs','ps'])for(const l of $(id).children)l.hidden=filter!='all'&&(filter=='yes')!=isDone(l.dataset.i);
+ $('none').hidden=[...$('qs').children,...$('ps').children].some(l=>!l.hidden);
+ const q=qs.filter(isDone).length,p=ps.filter(isDone).length,a=ks.filter(isDone).length;
+ $('cnt').innerHTML=`<span>Вопросы ${q} из 36</span><span>Практика ${p} из 9</span><span>Весь план ${Math.round(a/ks.length*100)}%</span>`;
+ $('seg').innerHTML=[...qs,...ps].map(i=>`<i class="${isDone(i)?'on':''}${i=='p1'?' p1':''}"></i>`).join('');
+ for(const b of $('cal').querySelectorAll('button')){const n=+b.dataset.d,x=D[n]||[],k=x.filter(isDone).length;
+  b.className=(n==cur?'now ':'')+(n==sel?'sel ':'')+(x.length&&k==x.length?'ok ':'')+(ready&&n<cur&&k<x.length?'late':'');
+  b.setAttribute('aria-label',n==19?'19 января, экзамен':`${n} января, сделано ${k} из ${x.length}`);b.setAttribute('aria-pressed',n==sel);
+  b.querySelector('.pips').innerHTML=x.map(i=>`<i class="${isDone(i)?'on':''}"></i>`).join('')}
+}
+function lateList(){const x=ready?ks.filter(i=>T[i].d<cur&&T[i].d!=sel&&!isDone(i)).sort((a,b)=>T[a].d-T[b].d):[];$('late').hidden=!x.length;$('lateL').innerHTML=x.map(i=>li(i,'l',1)).join('')}
+function show(){
+ const d=19-cur;$('left').textContent=d>0?`${d} ${pl(d,'день','дня','дней')} до экзамена`:d==0?'Экзамен сегодня':'Экзамен прошёл';
+ $('dt').textContent=`${sel==cur?'Сегодня, ':''}${sel} января, ${W[new Date(2027,0,sel).getDay()]}`;
+ $('ds').textContent=(cur<1&&sel==1?'Занятия начинаются в этот день. ':'')+SUB(sel);
+ $('day').innerHTML=(D[sel]||[]).map(i=>li(i,'d')).join('');
+ $('prev').disabled=sel==1;$('next').disabled=sel==19;lateList();mark();
+}
+$('cal').innerHTML=['пн','вт','ср','чт','пт','сб','вс'].map(x=>`<b>${x}</b>`).join('')+Array.from({length:19},(_,k)=>`<button data-d="${k+1}"${k?'':' style="grid-column:5"'}><span class="n">${k+1}</span>${k==18?'<span style="font-size:13px">экз.</span>':''}<span class="pips"${k==18?' hidden':''}></span></button>`).join('');
+$('qs').innerHTML=qs.map(i=>li(i,'a',1)).join('');$('ps').innerHTML=ps.map(i=>li(i,'a',1)).join('');
+$('cal').onclick=e=>{const b=e.target.closest('button');if(b){sel=+b.dataset.d;show()}};
+$('prev').onclick=()=>{sel=clamp(sel-1);show()};$('next').onclick=()=>{sel=clamp(sel+1);show()};
+$('flt').onclick=e=>{const b=e.target.closest('button');if(!b)return;filter=b.dataset.f;for(const x of $('flt').children)x.setAttribute('aria-pressed',x==b);mark()};
+const say=t=>{$('msg').textContent=t};
+const KEY='nachertalka-done';
+const load=()=>{try{const v=JSON.parse(localStorage.getItem(KEY));store=v&&typeof v=='object'?v:{}}catch(x){store={}}};
+document.addEventListener('change',e=>{const l=e.target.closest('li.t');if(!l)return;load();store[l.dataset.i]=e.target.checked;
+ try{localStorage.setItem(KEY,JSON.stringify(store));say('')}
+ catch(x){say('Отметка не сохранится: браузер запрещает хранить данные. Откройте страницу не в приватном режиме.')}
+ mark()});
+addEventListener('storage',()=>{load();lateList();mark()});
+const tick=()=>{const n=now();if(n!=cur){if(sel==clamp(cur))sel=clamp(n);cur=n;show()}};
+document.addEventListener('visibilitychange',tick);setInterval(tick,6e4);
+load();ready=true;show();
+}
+</script></body></html>
