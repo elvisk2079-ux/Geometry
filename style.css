@@ -2,7 +2,7 @@
 @media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#1d1513;--ink:#f7ebe5;--mut:#c3aca4;--mm:#4a2a20;--ln:#6b3d2e;--pen:#9db2ff;--on:#14182e;--rule:#40302b;--box:#262a44}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Golos Text",system-ui,sans-serif;overflow-wrap:break-word}
-.in{max-width:820px;margin:auto;padding-inline:16px}
+.in{max-width:820px;margin-inline:auto;padding-inline:16px}
 h1,.n{font-family:Jura,"Golos Text",sans-serif;font-weight:700}
 h1{font-size:clamp(30px,6vw,46px);line-height:1.15;margin:0;text-wrap:balance}h1.q{font-size:clamp(23px,4.4vw,34px)}
 .mm{background:var(--mm) linear-gradient(var(--ln) 1px,transparent 1px) 0 0/40px 40px;background-image:linear-gradient(var(--ln) 1px,transparent 1px),linear-gradient(90deg,var(--ln) 1px,transparent 1px);padding-block:28px}
@@ -16,6 +16,9 @@ a{color:var(--pen)}:focus-visible{outline:3px solid var(--pen);outline-offset:2p
 .txt{padding-block:20px 40px}.txt h2{font-size:22px;line-height:1.25;margin:32px 0 8px}.txt p{margin:0 0 12px}
 .txt ul,.txt ol{margin:0 0 14px;padding-left:26px}.txt li{margin-bottom:6px}
 .box{background:var(--box);padding:16px 18px;border-radius:6px}
+.sub{color:var(--mut);margin:6px 0 0}main h3{font-size:19px;margin:24px 0 0}
+.books{list-style:none;padding:0;margin:0 0 28px}.books li{padding:14px 0;border-bottom:1px solid var(--rule)}.books b{font-weight:600}.books span{display:block;font-size:15px;color:var(--mut)}
+.books p{margin:4px 0 0;display:flex;flex-wrap:wrap;gap:0 24px}.books a{line-height:44px;font-weight:600}
 figure{margin:22px 0}html{scroll-padding-top:60px}main>h2[id]{font-size:26px;margin:28px 0 0}
 figure img{display:block;margin:auto;max-width:100%;height:auto;background:#fff;border:1px solid var(--rule);border-radius:4px}
 figcaption{color:var(--mut);font-size:15px;margin-top:6px}
